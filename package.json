@@ -36,7 +36,7 @@
     "test": "c8 --reporter=lcov --reporter=text node  --test test/shorten-uuid.test.ts"
   },
   "devDependencies": {
-    "@babel/core": "^7.4.4",
+    "@babel/core": "^8.0.5",
     "@babel/eslint-parser": "^7.13.4",
     "@babel/preset-env": "^7.4.4",
     "@babel/preset-typescript": "^7.13.0",
